@@ -1,0 +1,1 @@
+build=success release=success release_nero=skipped versione=2.4.0 ramo=main commit=a6191ee38e4f8a734b346e2a056dad112aa260e0 data=2026-12-02T08:42:35Z
